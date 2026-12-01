@@ -1,0 +1,7 @@
+pymongo
+matplotlib
+reportlab
+tkcalendar
+pillow
+python-dotenv
+openpyxl
