@@ -1,4 +1,5 @@
-# TechStore — Ứng dụng bán hàng công nghệ (Tkinter + MongoDB)
+
+# pythonNC_nhom1 – TechStore
 
 Đồ án môn Python nâng cao.
 
@@ -133,3 +134,6 @@ Tạo tự động khi khởi động (`ensure_indexes`): `products.name`, `prod
 `suppliers.name` (unique), `purchases.receipt_code` (unique), `purchases.created_at`,
 `audit_logs.created_at`. Danh sách đầy đủ và lý do từng index nằm trong
 [TINH_NANG.md](TINH_NANG.md) mục 14.
+
+
+
